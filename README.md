@@ -23,6 +23,8 @@ So this is me! My portfolio of work and my story of transitioning into an aligne
 ![SQL](https://img.shields.io/badge/SQL-1f2937?style=flat&logo=postgresql&logoColor=white)
 ![Lovable](https://img.shields.io/badge/Lovable-1f2937?style=flat)
 ![Vercel](https://img.shields.io/badge/Vercel-1f2937?style=flat&logo=vercel&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-1f2937?style=flat&logo=vercel&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-1f2937?style=flat&logo=vercel&logoColor=white)
 
 ---
 
