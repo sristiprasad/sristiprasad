@@ -43,7 +43,7 @@ So this is me! My portfolio of work and my story of transitioning into an aligne
     <td>A user watches their ride get rejected again and again, while on the other side a driver mid-ride is interrupted by new requests—revealing how Rapido’s real-time signals create frustration for users and unsafe distractions for drivers.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series/Grocery%20Comparator%20Agent.md">Building an AI grocery assistant: Comparing quick commerce prices through whatsApp</a></td>
+    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series/Grocery%20Comparator%20Agent.md">Building an AI grocery assistant: Comparing quick commerce prices through whatsApp - but failing </a></td>
     <td>Multiple quick commerce apps, hours in comparing prices, more storage system taken up and a broken flow of ordering online. Save time when an agent does it with conversational skills on whatsapp. Get real time prices of your daily grocery grouped by popular quick-commerce apps.</td>
   </tr>
   <tr>
